@@ -1,0 +1,159 @@
+{
+  "objective": "Assess demand for a fictional bicycle repair kit subscription.",
+  "evaluationDate": "2026-12-01",
+  "freshness": {
+    "maxAgeDays": 730
+  },
+  "assumptions": [
+    "All figures are synthetic."
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Fictional Rider Survey",
+      "author": "Example Cycling Lab",
+      "url": "https://example.org/synthetic/s1",
+      "publicationDate": "2026-03-10",
+      "accessDate": "2026-11-30",
+      "sourceType": "report",
+      "classification": "primary",
+      "excerpt": "Synthetic excerpt from Fictional Rider Survey.",
+      "limitations": [
+        "Self-selected respondents."
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Fictional Survey Recap",
+      "author": "Sample Trade Weekly",
+      "url": "https://example.org/synthetic/s2",
+      "publicationDate": "2026-04-02",
+      "accessDate": "2026-11-30",
+      "sourceType": "report",
+      "classification": "secondary",
+      "excerpt": "Synthetic excerpt from Fictional Survey Recap.",
+      "limitations": [],
+      "dependsOn": [
+        "S1"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Fictional Sales Ledger",
+      "author": "Demo Retail Group",
+      "url": "https://example.org/synthetic/s3",
+      "publicationDate": "2026-02-01",
+      "accessDate": "2026-11-30",
+      "sourceType": "report",
+      "classification": "primary",
+      "excerpt": "Synthetic excerpt from Fictional Sales Ledger.",
+      "limitations": []
+    },
+    {
+      "id": "S4",
+      "title": "Fictional Pricing Note",
+      "author": "",
+      "url": "https://example.org/synthetic/s4",
+      "publicationDate": "2022-01-15",
+      "accessDate": "2026-11-30",
+      "sourceType": "report",
+      "classification": "secondary",
+      "excerpt": "Synthetic excerpt from Fictional Pricing Note.",
+      "limitations": []
+    },
+    {
+      "id": "S5",
+      "title": "Fictional Payment Pilot",
+      "author": "Example Cycling Lab",
+      "url": "https://example.org/synthetic/s5",
+      "publicationDate": "2026-10-20",
+      "accessDate": "2026-11-30",
+      "sourceType": "report",
+      "classification": "primary",
+      "excerpt": "Synthetic excerpt from Fictional Payment Pilot.",
+      "limitations": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "Surveyed riders report wanting scheduled repair kits.",
+      "importance": "mandatory",
+      "evidence": [
+        {
+          "sourceId": "S1",
+          "relationship": "supports"
+        },
+        {
+          "sourceId": "S2",
+          "relationship": "supports"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "statement": "Fictional kit sales were 1200 units in 2025.",
+      "importance": "high",
+      "evidence": [
+        {
+          "sourceId": "S3",
+          "relationship": "supports"
+        }
+      ],
+      "numeric": {
+        "subject": "Fictional repair kits",
+        "metric": "units sold",
+        "timeframe": "2025",
+        "unit": "units",
+        "value": 1200
+      }
+    },
+    {
+      "id": "C3",
+      "statement": "Riders will pay a monthly fee.",
+      "importance": "mandatory",
+      "evidence": [
+        {
+          "sourceId": "S5",
+          "relationship": "supports"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "statement": "The typical kit price is 15 credits.",
+      "importance": "low",
+      "evidence": [
+        {
+          "sourceId": "S4",
+          "relationship": "supports"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "statement": "Fictional kit sales were 900 units in 2025.",
+      "importance": "medium",
+      "evidence": [
+        {
+          "sourceId": "S5",
+          "relationship": "supports"
+        }
+      ],
+      "numeric": {
+        "subject": "Fictional repair kits",
+        "metric": "units sold",
+        "timeframe": "2025",
+        "unit": "units",
+        "value": 900
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "What churn would make the subscription unviable?",
+      "importance": "high"
+    }
+  ]
+}

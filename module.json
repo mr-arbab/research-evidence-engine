@@ -1,0 +1,37 @@
+{
+  "moduleId": "research-evidence-engine",
+  "name": "Research Evidence Engine",
+  "organization": "PhynixClub",
+  "category": "research-intelligence",
+  "version": "0.1.0",
+  "schemaVersion": "1.0",
+  "engine": "docs/core.mjs",
+  "operations": ["inspect", "report", "compare"],
+  "contract": {
+    "input": {
+      "inspect": "Dataset",
+      "report": "Dataset",
+      "compare": "{ before: Dataset, after: Dataset }",
+      "Dataset": {
+        "objective": "string",
+        "evaluationDate": "YYYY-MM-DD, required unless sources and claims are empty",
+        "freshness": "{ maxAgeDays?: integer (default 730), byType?: { [sourceType]: integer } }",
+        "sources": "[{ id, title, author, url|reference, publicationDate, accessDate, sourceType, classification: primary|secondary, excerpt, limitations: string[], dependsOn: sourceId[] }]",
+        "claims": "[{ id, statement, category, importance: mandatory|high|medium|low, timeframe, applicable?: boolean, evidence: [{ sourceId, relationship: supports|contradicts|contextualizes }], numeric?: { subject, metric, timeframe, unit, value } }]",
+        "assumptions": "string[]",
+        "questions": "[{ id, question, importance, resolved }]"
+      }
+    },
+    "output": {
+      "envelope": ["schemaVersion", "moduleId", "status", "results", "findings", "assumptions", "limitations"],
+      "status": ["EVIDENCE COMPLETE", "REVIEW REQUIRED", "INSUFFICIENT EVIDENCE"],
+      "findings": "[{ code, severity: error|warning|info, ref, message }]",
+      "results": {
+        "inspect": "{ objective, evaluationDate, metrics, sources, claims, questions, actions }",
+        "report": "inspect results plus markdown",
+        "compare": "{ newlySupported, newContradictions, resolvedGaps, addedClaims, removedClaims, excludedClaims, changedStatements, changedReferences, changedSources, evidenceCompleteness, statusChange, markdown }; status, findings and assumptions describe the after dataset"
+      }
+    },
+    "errors": "Invalid input throws InputError with a sanitized message; no envelope is returned."
+  }
+}

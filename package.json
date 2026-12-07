@@ -1,0 +1,13 @@
+{
+  "name": "research-evidence-engine",
+  "version": "0.1.0",
+  "description": "Turn information into verified intelligence: structural evidence evaluation for supplied research.",
+  "type": "module",
+  "bin": { "research-evidence": "bin/research-evidence.mjs" },
+  "exports": "./docs/core.mjs",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "author": "PhynixClub",
+  "homepage": "https://joinphynixclub.com",
+  "license": "MIT"
+}

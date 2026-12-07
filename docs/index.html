@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Research Evidence Engine — PhynixClub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p class="brand">PhynixClub</p>
+  <h1>Research Evidence Engine</h1>
+  <p>Turn information into verified intelligence.</p>
+  <p class="note">Checks the structure of evidence you supply. It is not independent fact-checking. Everything stays in this browser tab.</p>
+</header>
+<main>
+  <section>
+    <div class="bar">
+      <button id="demo">Load synthetic demo</button>
+      <label>Import JSON <input type="file" id="file" accept=".json,application/json"></label>
+      <button id="run" class="primary">Evaluate</button>
+    </div>
+    <label for="input">Research dataset (JSON)</label>
+    <textarea id="input" rows="12" spellcheck="false"></textarea>
+    <details>
+      <summary>Before/after comparison</summary>
+      <label for="baseline">Earlier dataset (JSON). The dataset above is the “after”.</label>
+      <textarea id="baseline" rows="8" spellcheck="false"></textarea>
+      <button id="compare">Compare</button>
+    </details>
+    <div class="bar">
+      <button id="copy" disabled>Copy Markdown</button>
+      <button id="copyJson" disabled>Copy JSON</button>
+      <button id="saveMd" disabled>Export Markdown</button>
+      <button id="saveJson" disabled>Export JSON</button>
+    </div>
+    <p id="message" role="status"></p>
+  </section>
+  <div id="out" aria-live="polite"></div>
+</main>
+<footer><a href="https://joinphynixclub.com" rel="noopener noreferrer">joinphynixclub.com</a> · v0.1.0 · MIT</footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

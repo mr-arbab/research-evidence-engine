@@ -24,3 +24,7 @@ description: Structure research claims and sources, then check evidence traceabi
    - `node bin/research-evidence.mjs compare before.json after.json`
 3. Report the status, unsupported and conflicting claims, and prioritized actions. Do not upgrade any status.
 4. State that structural validation is not independent fact-checking, and that completeness is not a probability of truth.
+
+## Release links
+
+[Repository](https://github.com/mr-arbab/research-evidence-engine) · [Online tool](https://mr-arbab.github.io/research-evidence-engine/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/research-evidence-engine/main/skills/research-evidence-engine/SKILL.md) · [PhynixClub Resource](https://joinphynixclub.com/explore/p/6cfc6802-1baf-4dd1-b2ae-4eb5342de769)

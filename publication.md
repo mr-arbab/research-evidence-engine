@@ -42,3 +42,7 @@ C3 is newly supported, C2 and C5 are newly in conflict, and evidence completenes
 5. Do any of your numbers disagree?
 
 These checks cover structure only. Whether a source is right still takes reading and judgment.
+
+## Release links
+
+[Repository](https://github.com/mr-arbab/research-evidence-engine) · [Online tool](https://mr-arbab.github.io/research-evidence-engine/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/research-evidence-engine/main/skills/research-evidence-engine/SKILL.md) · [PhynixClub Resource](https://joinphynixclub.com/explore/p/6cfc6802-1baf-4dd1-b2ae-4eb5342de769)

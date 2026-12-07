@@ -1,6 +1,6 @@
 # Research Evidence Engine
 
-**Turn information into verified intelligence.** By [PhynixClub](https://joinphynixclub.com). Version 0.1.0.
+**Review supplied research evidence for traceability, freshness, gaps, and conflicts.** By [PhynixClub](https://joinphynixclub.com). Version 0.1.0.
 
 A zero-dependency toolkit that checks how well your **supplied** claims are linked to your **supplied** sources. Here "verified" means structurally checked: it is not independent fact-checking.
 
@@ -92,3 +92,7 @@ No backend, AI API, database, tracking, persistence or URL fetching. The browser
 ## License
 
 MIT
+
+## Release links
+
+[Repository](https://github.com/mr-arbab/research-evidence-engine) · [Online tool](https://mr-arbab.github.io/research-evidence-engine/) · [Agent Skill](https://raw.githubusercontent.com/mr-arbab/research-evidence-engine/main/skills/research-evidence-engine/SKILL.md) · [PhynixClub Resource](https://joinphynixclub.com/explore/p/6cfc6802-1baf-4dd1-b2ae-4eb5342de769)
